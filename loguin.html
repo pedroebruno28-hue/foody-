@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="shortcut icon" href="ChatGPT Image 24 de set. de 2025, 23_22_29.png" type="image/x-icon">
+    <style>
+        body {
+            background: linear-gradient(135deg, #2196f3 0%, #21cbf3 100%);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background: #fff;
+            padding: 36px 28px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(33, 150, 243, 0.15), 0 2px 8px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 370px;
+            transition: box-shadow 0.3s;
+        }
+
+        .login-container:hover {
+            box-shadow: 0 12px 40px rgba(33, 150, 243, 0.25), 0 4px 16px rgba(0, 0, 0, 0.12);
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 28px;
+            color: #1976d2;
+            letter-spacing: 1px;
+            font-weight: 700;
+            text-shadow: 0 2px 8px rgba(33, 150, 243, 0.08);
+        }
+
+        .login-container label {
+            display: block;
+            margin-bottom: 8px;
+            color: #1565c0;
+            font-weight: 500;
+        }
+
+        .login-container input[type="text"],
+        .login-container input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #90caf9;
+            border-radius: 6px;
+            background: #e3f2fd;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            font-size: 15px;
+        }
+
+        .login-container input[type="text"]:focus,
+        .login-container input[type="password"]:focus {
+            border-color: #1976d2;
+            box-shadow: 0 0 0 2px #bbdefb;
+            outline: none;
+        }
+
+        .login-container button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(90deg, #1976d2 0%, #21cbf3 100%);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(33, 150, 243, 0.10);
+            transition: background 0.2s, box-shadow 0.2s;
+        }
+
+        .login-container button:hover {
+            background: linear-gradient(90deg, #1565c0 0%, #1976d2 100%);
+            box-shadow: 0 4px 16px rgba(33, 150, 243, 0.18);
+        }
+
+        .login-container .register-link {
+            display: block;
+            text-align: center;
+            margin-top: 18px;
+            color: #1976d2;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .login-container .register-link:hover {
+            color: #21cbf3;
+            text-decoration: underline;
+        }
+
+        /* Extra effect: animated border on container */
+        .login-container {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .login-container::before {
+            content: "";
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            border-radius: 18px;
+            border: 2px solid transparent;
+            background: linear-gradient(90deg, #2196f3, #21cbf3);
+            z-index: 0;
+            opacity: 0.15;
+            pointer-events: none;
+            animation: borderMove 3s linear infinite;
+        }
+
+        @keyframes borderMove {
+            0% {
+                opacity: 0.15;
+            }
+
+            50% {
+                opacity: 0.25;
+            }
+
+            100% {
+                opacity: 0.15;
+            }
+        }
+
+        .login-container>* {
+            position: relative;
+            z-index: 1;
+        }
+
+        img {
+            max-width: 150px;
+            /* Ajuste o tamanho como quiser */
+            height: auto;
+            display: block;
+            margin: 0 auto 10px;
+        }
+    </style>
+</head>
+
+<body>
+ 
+    <div class="login-container">
+        <h2>Entrar no Foody</h2>
+        <form>
+            <label for="username">Usuário</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Senha</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Entrar</button>
+        </form>
+        <a href="#" class="register-link">Criar conta</a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>foody</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="ChatGPT Image 24 de set. de 2025, 23_22_29.png" type="image/x-icon">
+</head>
+
+<body>
+ 
+    </section>
+    <div class="logo-space">
+        <img src="A_clean_and_modern_logo_design_for_a_restaurant_search_website_called__foody__The_logo_features_a_gradient_consisting_of_shades__3a8dde__a_rich_blue__and__6ec6ff__a_lighter_blue__The_text__foody__is_i.png"
+            alt="Foody Logo" style="display:block; margin: 0 auto; height:290px; width:290px; border-radius: 50%;">
+    </div>
+    <div class="animated-bg"></div>
+    <nav class="main-nav">
+
+        <button class="nav-btn"><a href="sobre.html" target="_blank" rel="noopener noreferrer">sobre nós</a></button>
+        <button class="nav-btn"><a href="loguin.html" target="_blank">loguin</a></button>
+        <button class="nav-btn"><a href="lugares.html" target="_blank">lugares</a></button>
+    </nav>
+    <div class="container">
+        <h1>Foody - Procure Restaurantes</h1>
+        <div class="search-bar">
+            <input type="text" id="search" placeholder="Digite o nome ou tipo de comida..."
+                oninput="filterRestaurants()">
+            <button class="btn-search" onclick="filterRestaurants()">🔍 Buscar</button>
+        </div>
+        <ul id="restaurant-list">
+            <li class="restaurant">Pizza da Vila <span class="type">Pizza</span> <button class="btn-info">Ver
+                    mais</button></li>
+            <li class="restaurant">Sushi House <span class="type">Japonês</span> <button class="btn-info">Ver
+                    mais</button></li>
+            <li class="restaurant">Churrascaria Boi Gordo <span class="type">Churrasco</span> <button
+                    class="btn-info">Ver mais</button></li>
+            <li class="restaurant">Veggie Life <span class="type">Vegetariano</span> <button class="btn-info">Ver
+                    mais</button></li>
+            <li class="restaurant">Taco Loco <span class="type">Mexicano</span> <button class="btn-info">Ver
+                    mais</button></li>
+        </ul>
+        <section class="blog-section">
+            <h2>Blog & Dicas</h2>
+            <div class="blog-list">
+                <div class="blog-card">
+                    <h3>Como escolher o restaurante ideal?</h3>
+                    <p>Dicas para encontrar o restaurante perfeito para cada ocasião e gosto.</p>
+                    <a href="blog.html" class="btn-blog">Leia mais</a>
+                </div>
+                <div class="blog-card">
+                    <h3>Top 5 comidas para experimentar</h3>
+                    <p>Descubra pratos incríveis e onde encontrá-los na sua cidade.</p>
+                    <a href="blog.html" class="btn-blog">Leia mais</a>
+                </div>
+                <div class="blog-card">
+                    <h3>Restaurantes sustentáveis</h3>
+                    <p>Conheça opções que respeitam o meio ambiente e oferecem comida saudável.</p>
+                    <a href="blog.html" class="btn-blog">Leia mais</a>
+                </div>
+            </div>
+        </section>
+        <footer class="student-footer">
+            <p>Site criado por um estudante para fins de aprendizado. Projeto Foody &copy; 2025</p>
+        </footer>
+    </div>
+    <script>
+        function filterRestaurants() {
+            const input = document.getElementById('search').value.toLowerCase();
+            const items = document.querySelectorAll('.restaurant');
+            items.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                item.style.display = text.includes(input) ? '' : 'none';
+            });
+        }
+        // Animação do fundo
+        document.addEventListener('DOMContentLoaded', function () {
+            const bg = document.querySelector('.animated-bg');
+            let angle = 0;
+            function animateGradient() {
+                angle = (angle + 0.5) % 360;
+                bg.style.background = `linear-gradient(${angle}deg, #3a8dde, #6ec6ff, #b3e0ff)`;
+                requestAnimationFrame(animateGradient);
+            }
+            animateGradient();
+        });
+    </script>
+</body>
+
+</html>
